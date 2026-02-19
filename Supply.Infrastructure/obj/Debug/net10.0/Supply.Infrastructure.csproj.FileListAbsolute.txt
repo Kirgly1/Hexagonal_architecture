@@ -1,0 +1,15 @@
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/bin/Debug/net10.0/Supply.Infrastructure.deps.json
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/bin/Debug/net10.0/Supply.Infrastructure.dll
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/bin/Debug/net10.0/Supply.Infrastructure.pdb
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/bin/Debug/net10.0/Supply.Domain.dll
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/bin/Debug/net10.0/Supply.Domain.pdb
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/obj/Debug/net10.0/Supply.Infrastructure.csproj.AssemblyReference.cache
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/obj/Debug/net10.0/Supply.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/obj/Debug/net10.0/Supply.Infrastructure.AssemblyInfoInputs.cache
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/obj/Debug/net10.0/Supply.Infrastructure.AssemblyInfo.cs
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/obj/Debug/net10.0/Supply.Infrastructure.csproj.CoreCompileInputs.cache
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/obj/Debug/net10.0/Supply.I.53B31B86.Up2Date
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/obj/Debug/net10.0/Supply.Infrastructure.dll
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/obj/Debug/net10.0/refint/Supply.Infrastructure.dll
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/obj/Debug/net10.0/Supply.Infrastructure.pdb
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Infrastructure/obj/Debug/net10.0/ref/Supply.Infrastructure.dll

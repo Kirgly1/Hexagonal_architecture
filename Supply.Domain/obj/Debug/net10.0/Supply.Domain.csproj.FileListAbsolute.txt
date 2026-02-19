@@ -1,0 +1,11 @@
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Domain/bin/Debug/net10.0/Supply.Domain.deps.json
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Domain/bin/Debug/net10.0/Supply.Domain.dll
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Domain/bin/Debug/net10.0/Supply.Domain.pdb
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Domain/obj/Debug/net10.0/Supply.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Domain/obj/Debug/net10.0/Supply.Domain.AssemblyInfoInputs.cache
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Domain/obj/Debug/net10.0/Supply.Domain.AssemblyInfo.cs
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Domain/obj/Debug/net10.0/Supply.Domain.csproj.CoreCompileInputs.cache
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Domain/obj/Debug/net10.0/Supply.Domain.dll
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Domain/obj/Debug/net10.0/refint/Supply.Domain.dll
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Domain/obj/Debug/net10.0/Supply.Domain.pdb
+/home/kirgly/RiderProjects/Hexagonal architecture/Supply.Domain/obj/Debug/net10.0/ref/Supply.Domain.dll
